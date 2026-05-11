@@ -1,0 +1,9 @@
+.wrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.svg {
+  display: block;
+  width: 100%;
+}
